@@ -13,7 +13,7 @@ Wie viel Bild bleibt bei gleicher Datenmenge übrig: MPEG-2, H.264 oder HEVC?
 - Eine Tabelle mit tatsächlicher Datenrate und gemessener Qualität bei 4, 8 und 12 Mbit/s.
 - `ergebnis/lupe.png`: derselbe kleine Ausschnitt viermal, stark vergrössert: Original, MPEG-2, H.264, HEVC.
 
-Im Video war es ein Wasserfall. MPEG-2 brauchte dort 11,5 Mbit/s für die Qualität, die HEVC mit 4 Mbit/s erreichte. Mit Ihrem Video fallen die Zahlen anders aus.
+Im Video war es ein Wasserfall. MPEG-2 brauchte dort rund 8 Mbit/s für die Qualität, die HEVC mit rund 4 Mbit/s erreichte. Zum Nachmachen: Video «Pwll Uffern» (CC0, Wikimedia Commons), `./codecs.sh Pwll_Uffern_Video_Afon_Pysgotwr.webm 0.3`. Mit Ihrem Video fallen die Zahlen anders aus.
 
 ## Wie es funktioniert
 
