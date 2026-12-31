@@ -1,0 +1,8 @@
+# Beispiel: /etc/netplan/90-sonos-smb1.yaml (Rechte 600)
+# Zweite Adresse auf derselben Netzwerkkarte, nur fuer den SMB1-Dienst.
+# Die Adresse muss frei sein und ausserhalb des DHCP-Bereichs des Routers liegen.
+network:
+  version: 2
+  ethernets:
+    eth0:
+      addresses: [192.0.2.39/24]

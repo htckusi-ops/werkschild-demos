@@ -1,0 +1,26 @@
+# Beispiel: /etc/systemd/system/smbd-sonos.service
+# Platzhalter anpassen: Netzwerkkarte eth0, Adresse 192.0.2.39, Datenpfad /srv/daten
+[Unit]
+Description=Samba mit SMB1 nur fuer Sonos S1 (nur lesen)
+After=network-online.target
+Wants=network-online.target
+# Erst starten, wenn die Datenplatte eingehaengt ist
+RequiresMountsFor=/srv/daten
+
+[Service]
+Type=notify
+NotifyAccess=all
+# systemd legt die eigenen Arbeitsverzeichnisse an
+RuntimeDirectory=samba-sonos
+StateDirectory=samba-sonos samba-sonos/lock samba-sonos/state samba-sonos/private
+CacheDirectory=samba-sonos
+# Bis zu 60 Sekunden warten, bis die zweite Adresse da ist
+ExecStartPre=/bin/sh -c 'for i in $(seq 60); do ip -4 addr show dev eth0 | grep -q "192.0.2.39/" && exit 0; sleep 1; done; exit 1'
+ExecStart=/usr/sbin/smbd --foreground --no-process-group -s /etc/samba/sonos/smb.conf
+ExecReload=/bin/kill -HUP $MAINPID
+LimitNOFILE=16384
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -11,6 +11,7 @@ Skripte aus den Videos des Kanals [WerkSchild](https://www.youtube.com/@WerkSchi
 | [`fernsehtechnik/transportstrom`](fernsehtechnik/transportstrom) | Programme zu einem Multiplex mischen, Pakete verlieren, ein Lehr-Schloss anbringen |
 | [`fernsehtechnik/codec-vergleich`](fernsehtechnik/codec-vergleich) | MPEG-2, H.264 und HEVC bei gleicher Datenmenge vergleichen, Klötzchen vergrössern |
 | [`fernsehtechnik/funksignal`](fernsehtechnik/funksignal) | Film eines Funksignals: Punkte, Welle und Spektrum bei steigendem Rauschen |
+| [`heimnetz/sonos-s1-samba`](heimnetz/sonos-s1-samba) | Alte Sonos-Lautsprecher am NAS, ohne SMB1 für das ganze NAS (Konfiguration, kein Skript) |
 | [`sicherheit/fremde-videos`](sicherheit/fremde-videos) | Was überlebt in einer Videodatei «neu verpacken», was «neu codieren»? |
 
 ## Vom Video zum Ordner
@@ -19,6 +20,7 @@ Skripte aus den Videos des Kanals [WerkSchild](https://www.youtube.com/@WerkSchi
 |---|---|
 | DVB zerlegt | `fernsehtechnik/transportstrom`, `fernsehtechnik/codec-vergleich`, `fernsehtechnik/funksignal` |
 | Fremde Videos sicher übernehmen | `sicherheit/fremde-videos` |
+| Ein eigener Samba nur für Sonos S1 (in Arbeit) | `heimnetz/sonos-s1-samba` |
 
 ## Loslegen
 

@@ -18,6 +18,7 @@ Diese Regeln gelten für jeden neuen Ordner.
 | Thema | Gehört hinein |
 |---|---|
 | `fernsehtechnik` | Übertragung, Codecs, Signale, Untertitel, Messen |
+| `heimnetz` | NAS, Netzwerk und Geräte zu Hause |
 | `sicherheit` | Dateien prüfen, Risiken zeigen, sicher entwickeln |
 | `ki` | künstliche Stimmen, Transkription, Arbeiten mit Agenten (noch leer, darum noch kein Ordner) |
 
@@ -35,6 +36,7 @@ Immer in dieser Reihenfolge:
 
 ## Skripte
 
+- Ein Ordner darf statt Skripten auch Beispielkonfigurationen enthalten: Adressen aus `192.0.2.0/24`, Platzhalter in einer Tabelle.
 - Oben im Skript stehen Zweck, Aufruf und Vereinfachungen. Ohne Angaben zeigt es die Hilfe.
 - Jeder Ordner läuft für sich allein. Testmaterial erzeugt das Skript selbst, Ergebnisse landen in `ergebnis/` und kommen nicht ins Repo.
 - Ein Durchgang dauert höchstens rund eine Minute.
