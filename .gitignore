@@ -1,0 +1,9 @@
+ergebnis/
+__pycache__/
+*.mp4
+*.mov
+*.mkv
+*.ts
+*.y4m
+*.wav
+/fernsehtechnik/funksignal/*.png
