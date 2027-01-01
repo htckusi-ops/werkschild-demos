@@ -6,7 +6,7 @@ Skripte aus den Videos des Kanals [WerkSchild](https://www.youtube.com/@WerkSchi
 
 ## Themen
 
-| Ordner | Was Sie damit ausprobieren |
+| Ordner | Was du damit ausprobieren kannst |
 |---|---|
 | [`fernsehtechnik/transportstrom`](fernsehtechnik/transportstrom) | Programme zu einem Multiplex mischen, Pakete verlieren, ein Lehr-Schloss anbringen |
 | [`fernsehtechnik/codec-vergleich`](fernsehtechnik/codec-vergleich) | MPEG-2, H.264 und HEVC bei gleicher Datenmenge vergleichen, Klötzchen vergrössern |

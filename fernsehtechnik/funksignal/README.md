@@ -10,7 +10,7 @@ Warum verträgt Satellitenfernsehen viel Rauschen, das Kabel aber nur wenig?
     python3 funksignal.py vergleich        alle drei beim gleichen Rauschen
     python3 funksignal.py tabelle          nur Zahlen
 
-Mit `--von 35 --bis 12` legen Sie das Rauschen fest, mit `--dauer 10` die Länge. `--bild` schreibt nur ein PNG.
+Mit `--von 35 --bis 12` legst du das Rauschen fest, mit `--dauer 10` die Länge. `--bild` schreibt nur ein PNG.
 
 ## Was dabei herauskommt
 
